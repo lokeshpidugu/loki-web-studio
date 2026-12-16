@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs><radialGradient id="a" cx="30%" cy="20%" r="90%"><stop stop-color="#A78BFA" stop-opacity=".45"/><stop offset="1" stop-color="#151821"/></radialGradient></defs>
+  <rect width="400" height="500" fill="url(#a)"/>
+  <g fill="none" stroke="#F5F5F5" stroke-opacity=".35" stroke-width="2"><circle cx="200" cy="200" r="66"/><path d="M75 430c10-100 68-135 125-135s115 35 125 135"/></g>
+  <text x="200" y="470" text-anchor="middle" fill="#F5F5F5" font-family="sans-serif" font-size="17">Photo placeholder</text>
+</svg>
